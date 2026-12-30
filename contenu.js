@@ -2,6 +2,7 @@
 //
 // Pour une vidéo :
 //   video   : le fichier complet avec le son, rangé dans videos/
+//             ou dans le 2e dépôt GitHub, portfolio-anis-sekhriou (chemin "/portfolio-anis-sekhriou/nom.mp4")
 //   youtube : ou bien le lien YouTube (il remplace alors le fichier)
 //   apercu  : un extrait court et sans son, rangé dans apercus/
 //   format  : "horizontal" (16:9) ou "vertical" (9:16)
@@ -15,6 +16,9 @@ window.CONTENU = {
 
   // Ajoute video ou youtube pour que le bouton du haut lance ton showreel.
   showreel: { youtube: "", video: "" },
+
+  // Les vidéos qui tournent en 3D sur l'accueil : le nom de leur fichier.
+  vedettes: ["digi-stay", "orea", "assala", "souryana", "inmir", "dalaa", "jeba", "shahin", "chine-2"],
 
   styles: [
     { id: "motion", nom: "Motion design" },
@@ -63,17 +67,49 @@ window.CONTENU = {
     { titre: "El Matine PVC", client: "Publicité, portes et fenêtres", role: "Vertical 9:16", style: "motion", format: "vertical", video: "videos/zr-matin.mp4", apercu: "apercus/zr-matin.mp4" },
     { titre: "El Matine PVC 2", client: "Publicité, portes et fenêtres", role: "Vertical 9:16", style: "motion", format: "vertical", video: "videos/zr-matine.mp4", apercu: "apercus/zr-matine.mp4" },
     { titre: "Fassi7, version 2", client: "Publicité, cours d'allemand", role: "Vertical 9:16", style: "montage", format: "vertical", video: "videos/fassi-2.mp4", apercu: "apercus/fassi-2.mp4" },
+    { titre: "Souryana Design", client: "Publicité, formation de broderie", role: "Vertical 9:16", style: "montage", format: "vertical", video: "/portfolio-anis-sekhriou/souryana.mp4", apercu: "apercus/souryana.mp4" },
+    { titre: "Digi Stay", client: "Face caméra, séjours et voyages", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/digi-stay.mp4", apercu: "apercus/digi-stay.mp4" },
+    { titre: "Orea x Medicube", client: "Publicité, cosmétique", role: "Vertical 9:16", style: "produit", format: "vertical", video: "/portfolio-anis-sekhriou/orea.mp4", apercu: "apercus/orea.mp4" },
+    { titre: "Djellaba 4 couleurs", client: "Publicité, mode femme", role: "Vertical 9:16", style: "produit", format: "vertical", video: "/portfolio-anis-sekhriou/jeba.mp4", apercu: "apercus/jeba.mp4" },
+    { titre: "Inmir Voyages", client: "Publicité, réveillon à Istanbul", role: "Vertical 9:16", style: "montage", format: "vertical", video: "/portfolio-anis-sekhriou/inmir.mp4", apercu: "apercus/inmir.mp4" },
+    { titre: "Assala Ameublement", client: "Publicité, dressing sur mesure", role: "Vertical 9:16", style: "montage", format: "vertical", video: "/portfolio-anis-sekhriou/assala.mp4", apercu: "apercus/assala.mp4" },
+    { titre: "Dr. Althea 345", client: "Publicité, beauté coréenne", role: "Vertical 9:16", style: "produit", format: "vertical", video: "/portfolio-anis-sekhriou/althea.mp4", apercu: "apercus/althea.mp4" },
+    { titre: "Dalaa", client: "Face caméra, accessoires de mariée", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/dalaa.mp4", apercu: "apercus/dalaa.mp4" },
+    { titre: "Acacia", client: "Publicité, rideaux et décoration", role: "Vertical 9:16", style: "montage", format: "vertical", video: "/portfolio-anis-sekhriou/acacia.mp4", apercu: "apercus/acacia.mp4" },
+    { titre: "Ateliers Diouls", client: "Motion design, formation pâtisserie", role: "Vertical 9:16", style: "motion", format: "vertical", video: "/portfolio-anis-sekhriou/hala.mp4", apercu: "apercus/hala.mp4" },
+    { titre: "Ladies Glows", client: "Face caméra, pack cosmétique", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/ladies-glows.mp4", apercu: "apercus/ladies-glows.mp4" },
+    { titre: "Maison Naffisa", client: "Publicité, abayas", role: "Vertical 9:16", style: "produit", format: "vertical", video: "/portfolio-anis-sekhriou/naffisa.mp4", apercu: "apercus/naffisa.mp4" },
+    { titre: "Capsules à café", client: "Publicité, produit", role: "Vertical 9:16", style: "produit", format: "vertical", video: "/portfolio-anis-sekhriou/capsules.mp4", apercu: "apercus/capsules.mp4" },
+    { titre: "Extract Air", client: "Motion design, extracteur d'air", role: "Vertical 9:16", style: "motion", format: "vertical", video: "/portfolio-anis-sekhriou/extract-air.mp4", apercu: "apercus/extract-air.mp4" },
+    { titre: "Daewoo DAV100A", client: "Publicité, nettoyeur haute pression", role: "Vertical 9:16", style: "produit", format: "vertical", video: "/portfolio-anis-sekhriou/daewoo.mp4", apercu: "apercus/daewoo.mp4" },
+    { titre: "WeDeco", client: "Publicité, coffrets de chocolat", role: "Vertical 9:16", style: "produit", format: "vertical", video: "/portfolio-anis-sekhriou/wedeco.mp4", apercu: "apercus/wedeco.mp4" },
+    { titre: "Formation en Chine", client: "Face caméra, titres derrière la personne", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/chine-2.mp4", apercu: "apercus/chine-2.mp4" },
+    { titre: "Digi Consult", client: "Face caméra, immigration Canada", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/digi-consult.mp4", apercu: "apercus/digi-consult.mp4" },
+    { titre: "Digi Stay, souvenirs", client: "Face caméra, séjours et voyages", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/digi-stay-souvenirs.mp4", apercu: "apercus/digi-stay-souvenirs.mp4" },
+    { titre: "Digi Stay, à la carte", client: "Face caméra, séjours et voyages", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/digi-stay-carte.mp4", apercu: "apercus/digi-stay-carte.mp4" },
+    { titre: "Leadix", client: "Publicité, formation en automatisation", role: "Vertical 9:16", style: "montage", format: "vertical", video: "/portfolio-anis-sekhriou/leadix.mp4", apercu: "apercus/leadix.mp4" },
+    { titre: "Adverlix Agency", client: "Face caméra, agence publicitaire", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/adverlix.mp4", apercu: "apercus/adverlix.mp4" },
+    { titre: "Digital Creator", client: "Motion design, agence de marketing", role: "Vertical 9:16", style: "motion", format: "vertical", video: "/portfolio-anis-sekhriou/digital-creator.mp4", apercu: "apercus/digital-creator.mp4" },
+    { titre: "Sparta GPS", client: "Face caméra, traceur GPS", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/sparta.mp4", apercu: "apercus/sparta.mp4" },
+    { titre: "Oram Agency", client: "Face caméra, agence publicitaire", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/oram.mp4", apercu: "apercus/oram.mp4" },
+    { titre: "Clinique Dentaire Ziane", client: "Présentation, hygiène du cabinet", role: "Vertical 9:16", style: "montage", format: "vertical", video: "/portfolio-anis-sekhriou/ziane.mp4", apercu: "apercus/ziane.mp4" },
+    { titre: "Elhalla, face caméra", client: "Face caméra, sérum", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/elhalla-2.mp4", apercu: "apercus/elhalla-2.mp4" },
+    { titre: "BitBait", client: "Face caméra, démonstration de produit", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/bitbait.mp4", apercu: "apercus/bitbait.mp4" },
+    { titre: "Vilazar", client: "Face caméra, parfum", role: "Vertical 9:16", style: "ugc", format: "vertical", video: "/portfolio-anis-sekhriou/vilazar.mp4", apercu: "apercus/vilazar.mp4" },
+    { titre: "Omra Mahmoud Bouzid", client: "Publicité, agence de voyage", role: "Vertical 9:16", style: "montage", format: "vertical", video: "/portfolio-anis-sekhriou/omra.mp4", apercu: "apercus/omra.mp4" },
+    { titre: "Algeria Creative", client: "Motion design, agence UGC", role: "Vertical 9:16", style: "motion", format: "vertical", video: "/portfolio-anis-sekhriou/algeria-creative.mp4", apercu: "apercus/algeria-creative.mp4" },
   ],
 
   // Ajoute rush et montage pour afficher le comparateur.
   avantApres: { rush: "", montage: "", legende: "Glisse pour comparer le rush et le résultat final." },
 
   // tarif est facultatif : laisse "" pour ne rien afficher.
-  // style : le filtre appliqué aux projets quand on clique sur la carte.
+  // style : le genre affiché dans les projets quand on clique.
   services: [
-    { nom: "Publicités verticales", description: "Des vidéos courtes pour les réseaux, avec un début qui accroche et un appel à l'action clair.", tarif: "", style: "produit", apercu: "apercus/oasera-3d.mp4" },
-    { nom: "Motion design", description: "Des écrans et des titres animés pour présenter une offre sans tournage.", tarif: "", style: "motion", apercu: "apercus/shahin.mp4" },
-    { nom: "Présentation d'entreprise", description: "Vos lieux et vos réalisations mis en valeur, avec des sous-titres en arabe et en français.", tarif: "", style: "montage", apercu: "apercus/ibm.mp4" },
+    { nom: "Motion design", description: "Des textes, des écrans et des logos animés pour présenter une offre sans tournage.", tarif: "", style: "motion", apercu: "apercus/shahin.mp4" },
+    { nom: "Publicité produit", description: "Le produit en vedette, un début qui accroche et un appel à l'action clair.", tarif: "", style: "produit", apercu: "apercus/orea.mp4" },
+    { nom: "Face caméra et UGC", description: "Votre rush rythmé, sous-titré en arabe et en français, avec des images qui montrent ce qui est dit.", tarif: "", style: "ugc", apercu: "apercus/digi-stay.mp4" },
+    { nom: "B-roll et sous-titres", description: "Vos lieux et vos réalisations mis en valeur, avec des images choisies et des sous-titres.", tarif: "", style: "montage", apercu: "apercus/assala.mp4" },
   ],
 
   methode: [

@@ -2,155 +2,133 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio de montage vidéo</title>
-  <meta name="description" content="Portfolio de montage vidéo : showreel, projets, services et contact.">
-  <meta name="theme-color" content="#0b0b0a">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anis Sekhriou, montage vidéo</title>
+  <meta name="description" content="Anis Sekhriou monte des vidéos verticales pour les marques : motion design, publicité produit, face caméra et UGC, en arabe et en français.">
+  <meta name="theme-color" content="#040817">
   <link rel="canonical" href="https://anounous46-coder.github.io/anis-sekhriou/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Anis Sekhriou · Montage vidéo">
+  <meta property="og:title" content="Anis Sekhriou, montage vidéo">
   <meta property="og:description" content="Des vidéos qu'on regarde jusqu'à la dernière seconde.">
   <meta property="og:url" content="https://anounous46-coder.github.io/anis-sekhriou/">
   <meta property="og:image" content="https://anounous46-coder.github.io/anis-sekhriou/images/partage.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0a'/%3E%3Cpath d='M11 8l14 8-14 8z' fill='%233f7dff'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232456ff'/%3E%3Cpath d='M12 8.5l12 7.5-12 7.5z' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
-  <script>document.documentElement.classList.add("js");</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
-  <div class="intro" id="intro" aria-hidden="true">
-    <span class="intro-nom" id="intro-nom"></span>
-    <span class="intro-tc" id="intro-tc">00:00:00:00</span>
-  </div>
+  <a class="evitement" href="#projets">Aller aux projets</a>
 
-  <header class="tete-site" id="tete-site">
-    <a class="tete-nom" id="tete-nom" href="#reel"></a>
-    <nav class="pilule" id="pilule" aria-label="Navigation principale">
-      <span class="pilule-indice" id="pilule-indice" aria-hidden="true"></span>
-      <a href="#projets">Projets</a>
+  <header class="tete" id="tete">
+    <a class="tete-nom" id="tete-nom" href="#accueil" translate="no"></a>
+    <nav class="tete-liens" aria-label="Navigation principale">
       <a class="lien-large" href="#services">Services</a>
+      <a href="#projets">Projets</a>
       <a class="lien-large" href="#methode">Méthode</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <section class="heros" id="reel" aria-labelledby="nom">
-      <div class="heros-video" id="heros-video"></div>
-      <div class="heros-voile" id="heros-voile"></div>
-      <div class="heros-contenu" id="heros-contenu">
-        <div class="heros-haut">
-          <p class="mono" id="metier"></p>
-          <p class="heros-accroche" id="accroche"></p>
+    <section class="heros" id="accueil" aria-labelledby="nom">
+      <div class="heros-texte">
+        <h1 id="nom" translate="no"></h1>
+        <p id="accroche"></p>
+      </div>
+      <div class="carrousel" id="carrousel" role="group" aria-roledescription="carrousel" aria-label="Vidéos en vedette"></div>
+      <div class="heros-bas">
+        <div class="legende">
+          <button class="rond" id="pause" type="button" aria-pressed="false"></button>
+          <p id="legende"></p>
         </div>
-        <div class="heros-bas">
-          <h1 id="nom"><span class="mot"><span id="nom-texte" style="--i:0"></span></span></h1>
-          <div class="heros-actions">
-            <button class="bouton-lire" id="lire-reel" type="button" data-aimant>
-              <span class="bouton-rond" aria-hidden="true"></span>
-              <span id="lire-reel-texte"></span>
-            </button>
-            <span class="mono heros-defiler" aria-hidden="true">Défiler <i></i></span>
-          </div>
+        <div class="actions">
+          <a class="action action-pleine" id="action-principale" href="#projets">Voir les projets</a>
+          <a class="action" data-whatsapp rel="noopener">WhatsApp</a>
+        </div>
+        <div class="fleches">
+          <button class="rond" id="avant" type="button" aria-label="Vidéo précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+          <button class="rond" id="apres" type="button" aria-label="Vidéo suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
         </div>
       </div>
     </section>
 
-    <section class="clair feuille manifeste-zone" aria-label="Présentation">
-      <p class="manifeste" id="manifeste"></p>
+    <section class="presentation" aria-label="Présentation">
+      <p id="manifeste"></p>
     </section>
 
-    <section class="galerie" id="projets" aria-labelledby="titre-projets">
-      <div class="galerie-colle" id="galerie-colle">
-        <div class="galerie-entete" id="galerie-entete">
-          <h2 id="titre-projets" class="titre">Projets <em id="compte"></em></h2>
-          <div class="filtres" id="filtres" role="group" aria-label="Filtrer les projets par style"></div>
-        </div>
-        <div class="galerie-fenetre" id="galerie-fenetre"><div class="galerie-piste" id="piste"></div></div>
-        <div class="galerie-avancement" aria-hidden="true"><span id="galerie-barre"></span></div>
-      </div>
+    <section class="services" id="services" aria-labelledby="titre-services">
+      <h2 class="titre" id="titre-services">Ce que je monte</h2>
+      <ul class="metiers" id="metiers"></ul>
     </section>
 
-    <div class="bande" aria-hidden="true"><div class="bande-texte" id="bande"></div></div>
+    <section class="projets" id="projets" aria-labelledby="titre-projets">
+      <h2 class="titre" id="titre-projets">Tous les projets</h2>
+      <div class="genres" id="genres" role="group" aria-label="Afficher un genre de vidéo"></div>
+      <p class="invisible" id="annonce" aria-live="polite"></p>
+      <ul class="planche" id="planche"></ul>
+    </section>
 
     <section class="comparaison" id="avant-apres" aria-labelledby="titre-comparaison">
-      <div class="section-entete">
-        <h2 id="titre-comparaison" class="titre">Du rush <em>au montage</em></h2>
-        <p class="section-note" id="comparaison-legende"></p>
-      </div>
-      <div class="comparateur" id="comparateur" data-curseur="Glisser">
-        <div class="comparateur-couche" id="couche-montage"><span class="mono comparateur-label a-droite">Montage</span></div>
-        <div class="comparateur-couche comparateur-haut" id="couche-rush"><span class="mono comparateur-label">Rush</span></div>
-        <div class="comparateur-ligne" aria-hidden="true"><span></span></div>
+      <h2 class="titre" id="titre-comparaison">Du rush au montage</h2>
+      <p class="chapeau" id="comparaison-legende"></p>
+      <div class="comparateur" id="comparateur">
+        <div class="couche" id="couche-montage"><span>Montage</span></div>
+        <div class="couche couche-rush" id="couche-rush"><span>Rush</span></div>
         <input id="comparateur-curseur" type="range" min="0" max="100" value="50" aria-label="Position entre le rush et le montage">
       </div>
     </section>
 
-    <section class="clair feuille services" id="services" aria-labelledby="titre-services">
-      <div class="section-entete">
-        <h2 id="titre-services" class="titre">Ce que <em>je monte</em></h2>
-      </div>
-      <div class="mosaique" id="mosaique"></div>
-    </section>
-
-    <section class="clair methode" id="methode" aria-labelledby="titre-methode">
-      <div class="section-entete">
-        <h2 id="titre-methode" class="titre">Comment <em>on travaille</em></h2>
-      </div>
+    <section class="methode" id="methode" aria-labelledby="titre-methode">
+      <h2 class="titre" id="titre-methode">Comment on travaille</h2>
       <ol class="etapes" id="etapes"></ol>
     </section>
 
     <section class="resultats" id="resultats" aria-labelledby="titre-resultats">
-      <div class="section-entete">
-        <h2 id="titre-resultats" class="titre">Les <em>résultats</em></h2>
-      </div>
-      <div class="chiffres" id="chiffres"></div>
+      <h2 class="titre" id="titre-resultats">Les résultats</h2>
+      <dl class="chiffres" id="chiffres"></dl>
       <div id="liste-avis"></div>
-      <div class="defilant" id="clients"></div>
+      <ul class="clients" id="clients"></ul>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="titre-contact">
-      <h2 id="titre-contact" class="contact-titre">Parlons de votre <em>prochaine vidéo.</em></h2>
+      <h2 class="contact-titre" id="titre-contact">Parlons de votre prochaine vidéo</h2>
+      <p class="contact-texte">Envoyez votre idée, un lien ou un rush. Je vous réponds pour en parler.</p>
       <div class="contact-liens" id="contact-liens"></div>
-      <footer class="pied mono">
-        <span id="pied-nom"></span>
-        <a href="#reel">Retour en haut</a>
+      <footer class="pied">
+        <span id="pied-nom" translate="no"></span>
+        <a href="#accueil">Retour en haut</a>
       </footer>
     </section>
   </main>
 
-  <div class="curseur" id="curseur" aria-hidden="true"><span id="curseur-texte"></span></div>
-  <div class="avancement" aria-hidden="true"><span id="avancement"></span></div>
-  <span class="timecode mono" id="timecode" aria-hidden="true">00:00:00:00</span>
-
-  <a class="wa-flottant" id="wa-flottant" rel="noopener">WhatsApp</a>
+  <a class="wa-flottant" id="wa-flottant" data-whatsapp rel="noopener">WhatsApp</a>
 
   <dialog class="lecteur" id="lecteur" aria-labelledby="lecteur-titre">
-    <div class="lecteur-haut">
-      <div>
-        <p class="lecteur-titre" id="lecteur-titre"></p>
-        <p class="mono lecteur-info" id="lecteur-info"></p>
+    <div class="lecteur-lueur" id="lecteur-lueur" aria-hidden="true"></div>
+    <div class="lecteur-cadre" id="lecteur-cadre"></div>
+    <div class="lecteur-cote">
+      <div class="lecteur-texte">
+        <h2 class="lecteur-titre" id="lecteur-titre"></h2>
+        <p class="lecteur-client" id="lecteur-client"></p>
       </div>
-      <div class="lecteur-boutons">
-        <div class="lecteur-suite">
-          <button class="lecteur-fleche" id="lecteur-avant" type="button" aria-label="Vidéo précédente">←</button>
-          <span class="mono" id="lecteur-rang"></span>
-          <button class="lecteur-fleche" id="lecteur-apres" type="button" aria-label="Vidéo suivante">→</button>
-        </div>
-        <button class="lecteur-fermer" id="lecteur-fermer" type="button">Fermer</button>
+      <a class="action action-pleine lecteur-demande" id="lecteur-demande" rel="noopener">Demander une vidéo dans ce style</a>
+      <div class="lecteur-suite" id="lecteur-suite">
+        <button class="rond" type="button" id="lecteur-avant" aria-label="Vidéo précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+        <span id="lecteur-rang"></span>
+        <button class="rond" type="button" id="lecteur-apres" aria-label="Vidéo suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
       </div>
     </div>
-    <div class="lecteur-zone"><div class="lecteur-cadre" id="lecteur-cadre"></div></div>
+    <button class="rond lecteur-fermer" id="lecteur-fermer" type="button" aria-label="Fermer la vidéo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </dialog>
 
-  <noscript><p class="sans-js">Active JavaScript pour voir ce portfolio.</p></noscript>
+  <noscript><p class="sans-js">Activez JavaScript pour voir les vidéos, ou écrivez à anissekhriou2022@gmail.com.</p></noscript>
 
-  <script src="contenu.js?v=6"></script>
-  <script src="site.js?v=6"></script>
+  <script src="contenu.js?v=9"></script>
+  <script src="site.js?v=9"></script>
 </body>
 </html>
