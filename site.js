@@ -76,12 +76,17 @@
   function transition(avant, changer, apres) {
     if (!document.startViewTransition || reduit.matches || !avant) { changer(); return; }
     avant.style.viewTransitionName = "cadre-video";
+    let change = false;
     const t = document.startViewTransition(() => {
+      change = true;
       avant.style.viewTransitionName = "";
       changer();
       const cible = apres && apres();
       if (cible) cible.style.viewTransitionName = "cadre-video";
     });
+    // Si l'animation tarde (téléphone lent, onglet caché), on ouvre sans elle.
+    setTimeout(() => { if (!change) t.skipTransition(); }, 350);
+    t.ready.catch(() => {});
     t.finished.finally(() => {
       cadreLecteur.style.viewTransitionName = "";
       avant.style.viewTransitionName = "";
